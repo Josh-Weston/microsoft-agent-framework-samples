@@ -17,7 +17,7 @@ wheels = [
 
 [[package]]
 name = "agent-framework-core"
-version = "1.26.0"
+version = "1.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "msgspec" },
@@ -28,9 +28,9 @@ dependencies = [
     { name = "regex" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/b0/632e1bd56c8d6202b146d81767ef3dc5dff0e25a05442aa0c571ac973612/agent_framework_core-1.26.0.tar.gz", hash = "sha256:7ecd792184c8e706220ea3994fba71aa422a3e8be396a510ec2c4dd014289bca", size = 827413, upload-time = "2026-11-12T18:25:08.694Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4e/8e/7eba76e3c227e773a3cf194f932fbf8b7cbdaf359ec6c8277c3f19bd868e/agent_framework_core-1.27.0.tar.gz", hash = "sha256:9d51aa65b87ac6e1cccba85398d1cadcbb462cda9f470c923bec0a0d62b85b38", size = 837033, upload-time = "2026-12-08T14:46:02.753Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/2a/5cc1d3b5274489355e57e273df3c5e330613a0b3e5498bd2bf6265500ed5/agent_framework_core-1.26.0-py3-none-any.whl", hash = "sha256:175b75f07e15d1bb7b6cea9cb35b965ac2528cd96e3eae8f791c85c48c7232b3", size = 889044, upload-time = "2026-11-12T18:25:48.022Z" },
+    { url = "https://files.pythonhosted.org/packages/14/5c/ea157687ea8d83aadee4b30c4fa9768b42344334a2e74d589dde1a0711e6/agent_framework_core-1.27.0-py3-none-any.whl", hash = "sha256:844a7c5ac604026c029014c3c3ce1f04a4c46a2e1d75ccf0bf7446df73b2203f", size = 898609, upload-time = "2026-12-08T14:46:33.087Z" },
 ]
 
 [[package]]
@@ -64,6 +64,21 @@ wheels = [
 ]
 
 [[package]]
+name = "agent-framework-hyperlight"
+version = "1.0.0b261112"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "agent-framework-core" },
+    { name = "hyperlight-sandbox" },
+    { name = "hyperlight-sandbox-backend-wasm", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine == 'AMD64' and sys_platform == 'win32')" },
+    { name = "hyperlight-sandbox-python-guest" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/34/3a/7df2d7a893fee6ff7e3082c19cadb6f3f897bfe043acb226afadae583c43/agent_framework_hyperlight-1.0.0b261112.tar.gz", hash = "sha256:a8895150f63773127fc9d95395b2f368330eab34257ed81f0af96ae294395c54", size = 34736, upload-time = "2026-11-12T18:25:22.174Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/92/be/eda0949c7955baa15cc90a2a4507867f3fef2c334329585495684cf13730/agent_framework_hyperlight-1.0.0b261112-py3-none-any.whl", hash = "sha256:02f85f28b4dbcb6fcc194e63bc0ace39c7313ee0913c63dd563a3a22472b5198", size = 33747, upload-time = "2026-11-12T18:26:00.973Z" },
+]
+
+[[package]]
 name = "agent-framework-ollama"
 version = "1.0.0b260730"
 source = { registry = "https://pypi.org/simple" }
@@ -91,14 +106,14 @@ wheels = [
 
 [[package]]
 name = "agent-framework-orchestrations"
-version = "1.3.2"
+version = "1.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "agent-framework-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/c7/550cce2e235ef5db6ddac16fbcc3a9922461b0f8173590f0fa74b08768c9/agent_framework_orchestrations-1.3.2.tar.gz", hash = "sha256:7fb8ddd74c085acda60cca08f1b4c52623ecfb4e03a08d93cea111d1f176da5c", size = 66580, upload-time = "2026-10-15T09:59:48.56Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8e/f7/4a8d17866c780b88c562b313a84233bca5ef1e60cd831cd6fc7c0291caf8/agent_framework_orchestrations-1.4.2.tar.gz", hash = "sha256:e6210ef9a5303f18d56a4bc7c2166f4ebb89447b467973253eb1c2010fdedff0", size = 66915, upload-time = "2026-11-07T15:42:13.21Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/83/63/ec5858d0605a646e03c7263ab89a8b9d5080221a14505e5d1c6cc5fb02b2/agent_framework_orchestrations-1.3.2-py3-none-any.whl", hash = "sha256:132d15190b812d57989e5c63616dbc0b26340cafccf2381ad714b067d9068f39", size = 73517, upload-time = "2026-10-15T09:59:12.349Z" },
+    { url = "https://files.pythonhosted.org/packages/24/0f/8ad5bc90a9e6ca23953fdda70fb25aa2ab8014e07c518bbd6e5f629fce54/agent_framework_orchestrations-1.4.2-py3-none-any.whl", hash = "sha256:f70421810c2e516ec69b80309440cdf12272bbe798b94ce2dbf1ed39b43855ea", size = 73912, upload-time = "2026-11-07T15:43:10.145Z" },
 ]
 
 [[package]]
@@ -820,6 +835,35 @@ wheels = [
 ]
 
 [[package]]
+name = "hyperlight-sandbox"
+version = "0.9.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/88/06/3b3e54583ea790bd154dcec18a7eb73394dce50337bff99fb4513991d443/hyperlight_sandbox-0.9.0.tar.gz", hash = "sha256:248320cbdf116c4198d08228a0ada6b7697c3033894878a5c6cd577bce5d53d1", size = 13274, upload-time = "2026-11-06T23:32:21.933Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a5/b0/f50c1afc6e544f57548bc3ab0ad6868021d2676707b33941c6a20a813bc9/hyperlight_sandbox-0.9.0-py3-none-any.whl", hash = "sha256:b953effd1f0d80385ceda74cd914ae841e03aefa5a30c051f7a85f4fb1c425ec", size = 6772, upload-time = "2026-11-06T23:32:21.05Z" },
+]
+
+[[package]]
+name = "hyperlight-sandbox-backend-wasm"
+version = "0.9.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f1/61/7418318bb5ceee70ff6df5315b4b562eaf9ad307b18b4d2b5d3cd7b21270/hyperlight_sandbox_backend_wasm-0.9.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:8515aa4caff2d656ca3ab46ef22512db5afeb8f5569797e03473710726be9fb5", size = 3945427, upload-time = "2026-11-06T23:31:36.825Z" },
+    { url = "https://files.pythonhosted.org/packages/80/50/a6011d16e37eae24e164d1b48098086a9d99c39f99bcfe72222b7f8f7162/hyperlight_sandbox_backend_wasm-0.9.0-cp314-cp314-win_amd64.whl", hash = "sha256:57de522ba9593eefbf462b20f21b0a7f6d6ef61b4b66e196e3ffc6792c38752a", size = 3371484, upload-time = "2026-11-06T23:31:38.464Z" },
+    { url = "https://files.pythonhosted.org/packages/23/99/716a35eb55836cec32dc1ace632a6d89e74aca4488cdc19c7fab806093b1/hyperlight_sandbox_backend_wasm-0.9.0-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:3cbcdd36f518b6557665350f20b21ffd2c22657b9999f558b6bc76e1cdb50bd6", size = 3946919, upload-time = "2026-11-06T23:31:40.928Z" },
+    { url = "https://files.pythonhosted.org/packages/10/1f/83f667fd87b134b8403d25cbacee28574016317cc77e5a1d8bf6d734714e/hyperlight_sandbox_backend_wasm-0.9.0-cp315-cp315-win_amd64.whl", hash = "sha256:a84c95a754e362763d0be537399823faea556f23edc61f74826d88326358e733", size = 3371975, upload-time = "2026-11-06T23:31:42.735Z" },
+]
+
+[[package]]
+name = "hyperlight-sandbox-python-guest"
+version = "0.9.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/e2/eb7725da01cf89083f33107ad9f28e87ce94940c6663a1369539ef222b38/hyperlight_sandbox_python_guest-0.9.0.tar.gz", hash = "sha256:9636369028aa5a062ad7bcc8d2d32c7b2854b72b3bdabbe61e21676c4b2e4c02", size = 21767147, upload-time = "2026-11-06T23:32:09.934Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5d/17/040c775b6c1c2d23a469b835a1d6ee0a269f16f7180a1a7ca2a7d3552acc/hyperlight_sandbox_python_guest-0.9.0-py3-none-any.whl", hash = "sha256:b04070e72c997e9b18e61639bb177d2b0945b3b963277a82bae0d4cb401d9eba", size = 21769679, upload-time = "2026-11-06T23:32:05.935Z" },
+]
+
+[[package]]
 name = "idna"
 version = "3.20"
 source = { registry = "https://pypi.org/simple" }
@@ -1296,6 +1340,7 @@ dependencies = [
     { name = "agent-framework-core" },
     { name = "agent-framework-foundry" },
     { name = "agent-framework-gemini" },
+    { name = "agent-framework-hyperlight" },
     { name = "agent-framework-ollama" },
     { name = "agent-framework-openai" },
     { name = "agent-framework-orchestrations" },
@@ -1317,12 +1362,13 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "agent-framework-anthropic", specifier = "==1.0.0b261022" },
-    { name = "agent-framework-core", specifier = "==1.26.0" },
+    { name = "agent-framework-core", specifier = "==1.27.0" },
     { name = "agent-framework-foundry", specifier = "==1.16.2" },
     { name = "agent-framework-gemini", specifier = "==1.0.0b261030" },
+    { name = "agent-framework-hyperlight", specifier = "==1.0.0b261112" },
     { name = "agent-framework-ollama", specifier = "==1.0.0b260730" },
     { name = "agent-framework-openai", specifier = "==1.18.2" },
-    { name = "agent-framework-orchestrations", specifier = "==1.3.2" },
+    { name = "agent-framework-orchestrations", specifier = "==1.4.2" },
     { name = "aiohttp", specifier = ">=3.13.5" },
     { name = "azure-ai-projects", specifier = ">=2.4.0" },
     { name = "azure-identity", specifier = "==1.27.0" },
